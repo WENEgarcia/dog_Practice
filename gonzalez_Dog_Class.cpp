@@ -68,6 +68,7 @@ int main() {
     cout << "Name: " << dog1.getName() << endl;
     cout << "Age: " << dog1.getAge() << endl;
     cout << "Breed: " << dog1.getBreed() << endl;
+    cout << "=================="; //Push, made it look better
 
     // WOOF WOOF
     dog1.bark();
